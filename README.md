@@ -38,8 +38,7 @@ dotnet run --project src/Api
 ```
 
 - Swagger UI:    Follow the link mentioned in Console app output
-- Neo4j Browser: http://localhost:7474 (neo4j / password)
-
+- Neo4j Browser: http://localhost:7474 (Username: neo4j / Password: password)
 
 ---
 ## Why Neo4j?
